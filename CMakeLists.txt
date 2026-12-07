@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.23)
 
 project(frehg2
-  VERSION 2.0.0
+  VERSION 3.0.0
   DESCRIPTION "Frehg2: coupled surface-water / groundwater / transport model"
   LANGUAGES CXX)
 
